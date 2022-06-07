@@ -22,12 +22,12 @@
   * Cloud Adoption Framework
 
     * [AWS CAF](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/welcome.html) - Experience and best practices to help you digitally transform and accelerate your business
-    1. [Business](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/business-perspective.html) - strategy and outcomes
-    2. [People](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/people-perspective.html) - culture and change
-    3. [Governance](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/governance-perspective.html) - control and oversight
-    4. [Platform](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/platform-perspective.html) - infrastructure and applications
-    5. [Security](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/security-perspective.html) - compliance and assurance
-    6. [Operations](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/operations-perspective.html) - health and availability
+      1. [Business](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/business-perspective.html) - strategy and outcomes
+      2. [People](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/people-perspective.html) - culture and change
+      3. [Governance](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/governance-perspective.html) - control and oversight
+      4. [Platform](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/platform-perspective.html) - infrastructure and applications
+      5. [Security](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/security-perspective.html) - compliance and assurance
+      6. [Operations](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/operations-perspective.html) - health and availability
 
   * Connect
 
@@ -62,28 +62,28 @@
 
   * App Runner
 
-    * [](https://docs.aws.amazon.com/apprunner/latest/dg/what-is-apprunner.html)AWS App Runner - Deploy from code a container image
+    * [AWS App Runner](https://docs.aws.amazon.com/apprunner/latest/dg/what-is-apprunner.html) - Deploy from code a container image
 
   * Batch
 
-    * [](https://docs.aws.amazon.com/batch/latest/userguide/what-is-batch.html)AWS Batch - Run workloads
+    * [AWS Batch](https://docs.aws.amazon.com/batch/latest/userguide/what-is-batch.html) - Run workloads
 
   * EC2 Auto Scaling
 
-    * [](https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html)Amazon EC2 Auto Scaling - Ensure correct number of healthy instances to handle the demand, for fault tolerance, high availability and reduced costs
-    * [](https://docs.aws.amazon.com/autoscaling/ec2/userguide/as-manual-scaling.html)S1 Manual
-    * [](https://docs.aws.amazon.com/autoscaling/ec2/userguide/as-scale-based-on-demand.html)S2 Dynamic
-    * [](https://docs.aws.amazon.com/autoscaling/ec2/userguide/ec2-auto-scaling-predictive-scaling.html)S3 Predictive
-    * [](https://docs.aws.amazon.com/autoscaling/ec2/userguide/ec2-auto-scaling-scheduled-scaling.html)S4 Scheduled
+    * [Amazon EC2 Auto Scaling](https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html) - Ensure correct number of healthy instances to handle the demand, for fault tolerance, high availability and reduced costs
+      1. [Manual](https://docs.aws.amazon.com/autoscaling/ec2/userguide/as-manual-scaling.html)
+      2. [Dynamic](https://docs.aws.amazon.com/autoscaling/ec2/userguide/as-scale-based-on-demand.html)
+      3. [Predictive](https://docs.aws.amazon.com/autoscaling/ec2/userguide/ec2-auto-scaling-predictive-scaling.html)
+      4. [Scheduled](https://docs.aws.amazon.com/autoscaling/ec2/userguide/ec2-auto-scaling-scheduled-scaling.html)
 
   * EC2 Image Builder
 
-    * [](https://docs.aws.amazon.com/imagebuilder/latest/userguide/what-is-image-builder.html)AWS EC2 Image Builder - Automate server images management
+    * [AWS EC2 Image Builder](https://docs.aws.amazon.com/imagebuilder/latest/userguide/what-is-image-builder.html) - Automate server images management
 
   * Elastic Beanstalk
 
-    * [](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/Welcome.html)AWS Elastic Beanstalk - Automate applications deployment by handling capacity, load balancing, scaling and health monitoring
-    * [](https://aws.amazon.com/es/elasticbeanstalk/)Elastic Beanstalk Contenedor de aplicaciones
+    * [AWS Elastic Beanstalk](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/Welcome.html) - Automate applications deployment by handling capacity, load balancing, scaling and health monitoring
+    * [Elastic Beanstalk](https://aws.amazon.com/elasticbeanstalk/) - Container
 
   * Elastic Compute Cloud
 
