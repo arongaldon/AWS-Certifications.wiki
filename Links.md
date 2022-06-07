@@ -1,3 +1,5 @@
+# AWS
+
 * Architecture
 
   * Global Infrastruture
@@ -19,43 +21,42 @@
 
   * Cloud Adoption Framework
 
-    * [](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/welcome.html)AWS CAF - Experience and best practices to help you digitally transform and accelerate your business
-    * [](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/business-perspective.html)P1 Business: strategy and outcomes
-    * [](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/people-perspective.html)P2 People: culture and change
-    * [](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/governance-perspective.html)P3 Governance: control and oversight
-    * [](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/platform-perspective.html)P4 Platform: infrastructure and applications
-    * [](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/security-perspective.html)P5 Security: compliance and assurance
-    * [](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/operations-perspective.html)P6 Operations: health and availability
+    * [AWS CAF](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/welcome.html) - Experience and best practices to help you digitally transform and accelerate your business
+    1. [Business](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/business-perspective.html) - strategy and outcomes
+    2. [People](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/people-perspective.html) - culture and change
+    3. [Governance](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/governance-perspective.html) - control and oversight
+    4. [Platform](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/platform-perspective.html) - infrastructure and applications
+    5. [Security](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/security-perspective.html) - compliance and assurance
+    6. [Operations](https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/operations-perspective.html) - health and availability
 
   * Connect
 
-    * [](https://docs.aws.amazon.com/connect/latest/adminguide/what-is-amazon-connect.html)Amazon Connect - Customers communication and support
+    * [Amazon Connect](https://docs.aws.amazon.com/connect/latest/adminguide/what-is-amazon-connect.html) - Customers communication and support
 
   * Control Tower
 
-    * [](https://docs.aws.amazon.com/controltower/latest/userguide/what-is-control-tower.html)AWS Control Tower? - Set up and govern a multi-account environment
+    * [AWS Control Tower](https://docs.aws.amazon.com/controltower/latest/userguide/what-is-control-tower.html) - Set up and govern a multi-account environment
 
   * Organizations
 
-    * [](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_introduction.html)AWS Organizations - Consolidate multiple accounts into a centrally managed organization
-    * [](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html)Service control policies (SCPs) - Control over the maximum permissions for all accounts
+    * [AWS Organizations](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_introduction.html) - Consolidate multiple accounts into a centrally managed organization
+    * [Service control policies (SCPs)](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html) - Control over the maximum permissions for all accounts
 
   * Simple Email Service
 
-    * [](https://docs.aws.amazon.com/ses/latest/dg/Welcome.html)Amazon SES - Send and receive emails using our own addresses and domains
+    * [Amazon SES](https://docs.aws.amazon.com/ses/latest/dg/Welcome.html) - Send and receive emails using our own addresses and domains
 
 * CLF-C01
 
   * Exam
 
-    * [](https://aws.amazon.com/es/certification/certified-cloud-practitioner/?ch=cta&cta=header&p=2)CLF-C01 Schedule and Exam
-    * [](https://explore.skillbuilder.aws/learn/course/134/AWS%2520Cloud%2520Practitioner%2520Essentials)CLF-C01 Skill Builder
+    * [CLF-C01 Schedule and Exam](https://aws.amazon.com/es/certification/certified-cloud-practitioner/?ch=cta&cta=header&p=2)
+    * [CLF-C01 Skill Builder](https://explore.skillbuilder.aws/learn/course/134/AWS%2520Cloud%2520Practitioner%2520Essentials) - Free courses
 
   * Notes
 
-    * [](https://github.com/arongaldon/AWS-CLF-01)arongaldon/AWS-CLF-01
-    * [](https://towardsdatascience.com/3-steps-to-get-aws-cloud-practitioner-certified-in-2-weeks-or-less-772178f48249)AWS Certified Cloud Practitioner in 3 steps
-    * [](https://github.com/yurynino/learning-aws-practitioner)AWS Certified Cloud Practitioner resources
+    * [AWS Certified Cloud Practitioner in 3 steps](https://towardsdatascience.com/3-steps-to-get-aws-cloud-practitioner-certified-in-2-weeks-or-less-772178f48249)
+    * [AWS Certified Cloud Practitioner resources](https://github.com/yurynino/learning-aws-practitioner)
 
 * Compute
 
@@ -452,4 +453,3 @@
     * [](https://docs.aws.amazon.com/storagegateway/latest/vgw/WhatIsStorageGateway.html)Volume Gateway
 
     * [](https://aws.amazon.com/marketplace)Marketplace
-
