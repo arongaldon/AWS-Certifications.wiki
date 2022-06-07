@@ -1,5 +1,3 @@
-# Links
-
 * Architecture
 
   * Global Infrastruture
