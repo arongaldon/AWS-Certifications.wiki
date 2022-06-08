@@ -1,6 +1,6 @@
 # AWS
 
-* Architecture
+## Architecture
 
   * Global Infrastruture
 
@@ -51,7 +51,7 @@
   * Exam
 
     * [CLF-C01 Schedule and Exam](https://aws.amazon.com/es/certification/certified-cloud-practitioner/?ch=cta&cta=header&p=2)
-    * [CLF-C01 Skill Builder](https://explore.skillbuilder.aws/learn/course/134/AWS%2520Cloud%2520Practitioner%2520Essentials) - Free courses
+    * [AWS Training & Certification](https://www.aws.training)
 
   * Notes
 
