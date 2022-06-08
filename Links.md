@@ -4,7 +4,7 @@
 
   * Global Infrastruture
 
-    * [Global Infrastructure](https://aws.amazon.com/about-aws/global-infrastructure/)
+    * [Global Infrastructure](https://aws.amazon.com/about-aws/global-infrastructure)
     * [Regions and Zones](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html)
 
   * Well-Architected Framework
@@ -83,105 +83,103 @@
   * Elastic Beanstalk
 
     * [AWS Elastic Beanstalk](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/Welcome.html) - Automate applications deployment by handling capacity, load balancing, scaling and health monitoring
-    * [Elastic Beanstalk](https://aws.amazon.com/elasticbeanstalk/) - Container
+    * [Elastic Beanstalk](https://aws.amazon.com/elasticbeanstalk) - Container
 
   * Elastic Compute Cloud
 
-    * [](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)Amazon EC2 - Scalable computing - virtual servers
-    * [](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-on-demand-instances.html)O1 On-Demand Instances
-    * [](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-reserved-instances.html)O2 Reserved Instances
-    * [](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-scheduled-instances.html)O3 Scheduled Instances
-    * [](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-spot-instances.html)O4 Spot Instances
-    * [](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/dedicated-hosts-overview.html)O5 Dedicated Hosts
-    * [](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/dedicated-instance.html)O6 Dedicated Instances
-    * [](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-capacity-reservations.html)O7 On-Demand Capacity Reservations
+    * [Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html) - Scalable computing - virtual servers
+      1. [On-Demand Instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-on-demand-instances.html)
+      2. [Reserved Instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-reserved-instances.html)
+      3. [Scheduled Instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-scheduled-instances.html)
+      4. [Spot Instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-spot-instances.html)
+      5. [Dedicated Hosts](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/dedicated-hosts-overview.html)
+      6. [Dedicated Instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/dedicated-instance.html)
+      7. [On-Demand Capacity Reservations](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-capacity-reservations.html)
 
   * Lambda
 
-    * [](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)AWS Lambda - Run code without managing servers and payed-per-use
-    * [](https://docs.aws.amazon.com/whitepapers/latest/security-overview-aws-lambda/runtime-maintenance-in-lambda.html)Runtime Maintenance in Lambda
-    * [](https://docs.aws.amazon.com/lambda/latest/dg/lambda-golang.html)Working with Go
-    * [](https://docs.aws.amazon.com/lambda/latest/dg/lambda-python.html)Working with Python
+    * [AWS Lambda](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html) - Run code without managing servers and payed-per-use
+    * [Runtime Maintenance in Lambda](https://docs.aws.amazon.com/whitepapers/latest/security-overview-aws-lambda/runtime-maintenance-in-lambda.html)
+    * [Working with Go](https://docs.aws.amazon.com/lambda/latest/dg/lambda-golang.html)
+    * [Working with Python](https://docs.aws.amazon.com/lambda/latest/dg/lambda-python.html)
 
   * Lightsail
 
-    * [](https://lightsail.aws.amazon.com/ls/docs/en_us/articles/what-is-amazon-lightsail)Amazon Lightsail - Images ready to build websites or web applications
-    * [](https://aws.amazon.com/es/free/compute/lightsail/?trk=1a1beef8-3d2e-4d52-881c-47f0947193e8&sc_channel=ps&sc_campaign=acquisition&sc_medium=ACQ-P|PS-GO|Brand|Desktop|SU|Compute|Lightsail|ES|ES|Text&s_kwcid=AL!4422!3!588732065412!e!!g!!amazon%20web%20services%20lightsail&ef_id=CjwKCAjw4ayUBhA4EiwATWyBrrfG1zNtv7GcHmJo9kK8OT5XGW0pYAGgvlYSIbdI1L6OhfsKudr-jhoC_jgQAvD_BwE:G:s&s_kwcid=AL!4422!3!588732065412!e!!g!!amazon%20web%20services%20lightsail)Lightsail Easy Cloud Server
+    * [Amazon Lightsail](https://lightsail.aws.amazon.com/ls/docs/en_us/articles/what-is-amazon-lightsail) - Images ready to build websites or web applications
 
   * Machine Images
 
-    * [](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html)Amazon Machine Images - Information required to launch an instance
+    * [AMIs](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html) - Information required to launch an instance
 
   * Serverless Application Repository
 
-    * [](https://docs.aws.amazon.com/serverlessrepo/latest/devguide/what-is-serverlessrepo.html)AWS Serverless Application Repository - Make it easy to find, deploy and publish serverless applications
-    * [](https://aws.amazon.com/es/serverless/)Serverless Ejecución de código sólo cuando se necesita
+    * [AWS Serverless Application Repository](https://docs.aws.amazon.com/serverlessrepo/latest/devguide/what-is-serverlessrepo.html) - Make it easy to find, deploy and publish serverless applications
 
 ## Containers
 
   * Elastic Container Registry
 
-    * [](https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html)Amazon ECR - Container images repositories
+    * [Amazon ECR](https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html) - Container images repositories
 
   * Elastic Container Service
 
-    * [](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html)Amazon ECS - Container management on a cluster
-    * [](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/AWS_Fargate.html)Amazon ECS on AWS Fargate - Automate server type election and when to scale or optimize our clusters
+    * [Amazon ECS](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html) - Container management on a cluster
+    * [Amazon ECS on AWS Fargate](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/AWS_Fargate.html) - Automate server type election and when to scale or optimize our clusters
 
   * Elastic Kubernetes Service
 
-    * [](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html)Amazon EKS - Managed Kubernetes control plane for each cluster
+    * [Amazon EKS](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html) - Managed Kubernetes control plane for each cluster
 
   * Red Hat OpenShift Service on AWS
 
-    * [](https://docs.aws.amazon.com/ROSA/latest/userguide/what-is-rosa.html)ROSA - Managed OpenShift for containerized applications
+    * [ROSA](https://docs.aws.amazon.com/ROSA/latest/userguide/what-is-rosa.html) - Managed OpenShift for containerized applications
 
 ## Costs
 
   * AWS Application Cost Profiler
 
-    * [](https://docs.aws.amazon.com/application-cost-profiler/latest/userguide/introduction.html)AWS Application Cost Profiler - Separate costs by tenants
+    * [AWS Application Cost Profiler](https://docs.aws.amazon.com/application-cost-profiler/latest/userguide/introduction.html) - Separate costs by tenants
 
   * AWS Billing Conductor
 
-    * [](https://docs.aws.amazon.com/billingconductor/latest/userguide/what-is-billingconductor.html)AWS Billing Conductor - Model the billing relationship with customers or business units
-    * [](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/billing-what-is.html)Billing and Cost Management Console
+    * [AWS Billing Conductor](https://docs.aws.amazon.com/billingconductor/latest/userguide/what-is-billingconductor.html) - Model the billing relationship with customers or business units
+    * [Billing and Cost Management Console](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/billing-what-is.html)
 
   * AWS Budgets
 
-    * [](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html)AWS Budgets - Managing your costs
+    * [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html) - Managing your costs
 
   * AWS Cost Explorer
 
-    * [](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html)AWS Cost Explorer - Analyzing your costs and usage over time, create custom reports
+    * [AWS Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html) - Analyzing your costs and usage over time, create custom reports
 
   * AWS Marketplace Subscriptions
 
-    * [](https://docs.aws.amazon.com/marketplace/latest/buyerguide/service-catalog.html)AWS Marketplace subscriptions to AWS Service Catalog
+    * [AWS Marketplace subscriptions to AWS Service Catalog](https://docs.aws.amazon.com/marketplace/latest/buyerguide/service-catalog.html)
 
   * AWS Pricing Calculator
 
-    * [](https://docs.aws.amazon.com/pricing-calculator/latest/userguide/what-is-pricing-calculator.html)AWS Pricing Calculator - Estimate costs depending of use cases
+    * [AWS Pricing Calculator](https://docs.aws.amazon.com/pricing-calculator/latest/userguide/what-is-pricing-calculator.html) - Estimate costs depending of use cases
 
   * Pricing
 
-    * [](https://aws.amazon.com/pricing/)AWS Pricing
-    * [](https://docs.aws.amazon.com/whitepapers/latest/how-aws-pricing-works/get-started-with-the-aws-free-tier.html)Free Tier - One year free of EC2, S3, RDS and CloudFront
-    * [](https://docs.aws.amazon.com/whitepapers/latest/how-aws-pricing-works/aws-pricingtco-tools.html)Total cost of ownership Pricing Tools - TCO is the overall cost of the services throughout their life cycle
+    * [AWS Pricing](https://aws.amazon.com/pricing)
+    * [Free Tier](https://docs.aws.amazon.com/whitepapers/latest/how-aws-pricing-works/get-started-with-the-aws-free-tier.html) - One year free of EC2, S3, RDS and CloudFront
+    * [TOC Pricing Tools](https://docs.aws.amazon.com/whitepapers/latest/how-aws-pricing-works/aws-pricingtco-tools.html) - TCO is the overall cost of the services throughout their life cycle
 
   * Reservation models
 
-    * [](https://aws.amazon.com/ec2/pricing/reserved-instances/)Amazon EC2 Reserved Instances
-    * [](https://docs.aws.amazon.com/whitepapers/latest/cost-optimization-reservation-models/amazon-ec2-reserved-instances.html)EC2 Reserved Instances
-    * [](https://docs.aws.amazon.com/whitepapers/latest/cost-optimization-reservation-models/reservation-models-for-other-aws-services.html)Reservation models for other services
+    * [Amazon EC2 Reserved Instances](https://aws.amazon.com/ec2/pricing/reserved-instances)
+    * [EC2 Reserved Instances](https://docs.aws.amazon.com/whitepapers/latest/cost-optimization-reservation-models/amazon-ec2-reserved-instances.html)
+    * [Reservation models for other services](https://docs.aws.amazon.com/whitepapers/latest/cost-optimization-reservation-models/reservation-models-for-other-aws-services.html)
 
   * Support Plans
 
-    * [](https://aws.amazon.com/premiumsupport/plans/)AWS Support Plan Comparison
-    * [](https://aws.amazon.com/premiumsupport/plans/developers/)P1 Developer Support
-    * [](https://aws.amazon.com/premiumsupport/plans/business/)P2 Business Support
-    * [](https://aws.amazon.com/premiumsupport/plans/enterprise-onramp/)P3 Enterprise On-Ramp Support
-    * [](https://aws.amazon.com/premiumsupport/plans/enterprise/)P4 Enterprise Support
+    * [AWS Support Plan Comparison](https://aws.amazon.com/premiumsupport/plans)
+      1. [Developer Support](https://aws.amazon.com/premiumsupport/plans/developers)
+      2. [Business Support](https://aws.amazon.com/premiumsupport/plans/business)
+      3. [Enterprise On-Ramp Support](https://aws.amazon.com/premiumsupport/plans/enterprise-onramp)
+      4. [Enterprise Support](https://aws.amazon.com/premiumsupport/plans/enterprise)
 
 ## Data
 
@@ -201,7 +199,7 @@
 
     * [](https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html)AWS Config - View of the configurations of AWS resources
     * [](https://docs.aws.amazon.com/config/latest/developerguide/evaluate-config.html)AWS Config Rules
-    * [](https://www.sumologic.com/blog/aws-config-vs-cloudtrail/)AWS Config vs. CloudTrail
+    * [](https://www.sumologic.com/blog/aws-config-vs-cloudtrail)AWS Config vs. CloudTrail
     * [](https://docs.aws.amazon.com/config/latest/developerguide/aws-config-landing-page.html)Using AWS Config
 
   * EMR
@@ -252,7 +250,7 @@
   * DynamoDB
 
     * [](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html)Amazon DynamoDB - Fast NoSQL database based on tables of items with attributes
-    * [](https://aws.amazon.com/es/dynamodb/dax/)DAX DynamoDB Accelerator
+    * [](https://aws.amazon.com/es/dynamodb/dax)DAX DynamoDB Accelerator
     * [](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/AutoScaling.html)DynamoDB Auto Scaling
 
   * ElastiCache
@@ -270,13 +268,13 @@
     * [](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_SQLServer.html)Microsoft SQL Server on Amazon RDS
     * [](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_MySQL.html)MySQL on Amazon RDS
     * [](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_PostgreSQL.html)PostgreSQL on Amazon RDS
-    * [](https://aws.amazon.com/blogs/database/scaling-your-amazon-rds-instance-vertically-and-horizontally/)Scaling Your Amazon RDS Instance Vertically and Horizontally
+    * [](https://aws.amazon.com/blogs/database/scaling-your-amazon-rds-instance-vertically-and-horizontally)Scaling Your Amazon RDS Instance Vertically and Horizontally
 
 ## Migration
 
   * Database Migration Service
 
-    * [](https://aws.amazon.com/dms/)DMS - Migrate databases uninterruptedly
+    * [](https://aws.amazon.com/dms)DMS - Migrate databases uninterruptedly
 
   * Server Migration Service
 
@@ -294,7 +292,7 @@
 
   * Strategies
 
-    * [](https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/)Strategies for Migrating Applications to the Cloud
+    * [](https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud)Strategies for Migrating Applications to the Cloud
 
 ## Monitoring
 
@@ -406,7 +404,7 @@
   * Shared Responsibility Model
 
     * [](https://docs.aws.amazon.com/whitepapers/latest/introduction-devops-aws/shared-responsibility.html)AWS Shared Responsibility Model - Between AWS and the customer
-    * [](https://aws.amazon.com/compliance/shared-responsibility-model/)Shared Responsibility Model
+    * [](https://aws.amazon.com/compliance/shared-responsibility-model)Shared Responsibility Model
 
   * Web Application Firewall &amp; Shield
 
@@ -442,7 +440,7 @@
     * [](https://docs.aws.amazon.com/amazonglacier/latest/dev/introduction.html)Amazon S3 Glacier - Low-cost S3 storage for archiving and backup objects
     * [](https://docs.aws.amazon.com/AmazonS3/latest/userguide/transfer-acceleration.html)Configuring fast, secure file transfers using Amazon S3 Transfer Acceleration
     * [](https://docs.aws.amazon.com/amazonglacier/latest/dev/downloading-an-archive-two-steps.html)Retrieving S3 Glacier Archives
-    * [](https://aws.amazon.com/s3/faqs/)S3 faq
+    * [](https://aws.amazon.com/s3/faqs)S3 faq
     * [](https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html#sc-freq-data-access)Storage classes
 
   * Storage Gateway
