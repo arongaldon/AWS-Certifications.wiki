@@ -17,7 +17,7 @@
       5. [Cost Optimization](https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-optimization.html)
       6. [Sustainability](https://docs.aws.amazon.com/wellarchitected/latest/framework/sustainability.html)
 
-* Business
+## Business
 
   * Cloud Adoption Framework
 
@@ -46,7 +46,7 @@
 
     * [Amazon SES](https://docs.aws.amazon.com/ses/latest/dg/Welcome.html) - Send and receive emails using our own addresses and domains
 
-* CLF-C01
+## Certifications
 
   * Exam
 
@@ -58,7 +58,7 @@
     * [AWS Certified Cloud Practitioner in 3 steps](https://towardsdatascience.com/3-steps-to-get-aws-cloud-practitioner-certified-in-2-weeks-or-less-772178f48249)
     * [AWS Certified Cloud Practitioner resources](https://github.com/yurynino/learning-aws-practitioner)
 
-* Compute
+## Compute
 
   * App Runner
 
@@ -117,7 +117,7 @@
     * [](https://docs.aws.amazon.com/serverlessrepo/latest/devguide/what-is-serverlessrepo.html)AWS Serverless Application Repository - Make it easy to find, deploy and publish serverless applications
     * [](https://aws.amazon.com/es/serverless/)Serverless Ejecución de código sólo cuando se necesita
 
-* Containers
+## Containers
 
   * Elastic Container Registry
 
@@ -136,7 +136,7 @@
 
     * [](https://docs.aws.amazon.com/ROSA/latest/userguide/what-is-rosa.html)ROSA - Managed OpenShift for containerized applications
 
-* Costs
+## Costs
 
   * AWS Application Cost Profiler
 
@@ -183,7 +183,7 @@
     * [](https://aws.amazon.com/premiumsupport/plans/enterprise-onramp/)P3 Enterprise On-Ramp Support
     * [](https://aws.amazon.com/premiumsupport/plans/enterprise/)P4 Enterprise Support
 
-* Data
+## Data
 
   * Athena
 
@@ -227,7 +227,7 @@
 
     * [](https://docs.aws.amazon.com/quicksight/latest/user/welcome.html)Amazon QuickSight - Business intelligence
 
-* Databases
+## Databases
 
   * Amazon DocumentDB
 
@@ -272,7 +272,7 @@
     * [](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_PostgreSQL.html)PostgreSQL on Amazon RDS
     * [](https://aws.amazon.com/blogs/database/scaling-your-amazon-rds-instance-vertically-and-horizontally/)Scaling Your Amazon RDS Instance Vertically and Horizontally
 
-* Migration
+## Migration
 
   * Database Migration Service
 
@@ -296,7 +296,7 @@
 
     * [](https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/)Strategies for Migrating Applications to the Cloud
 
-* Monitoring
+## Monitoring
 
   * CloudTrail
 
@@ -320,7 +320,7 @@
 
     * [](https://docs.aws.amazon.com/awssupport/latest/user/trusted-advisor.html)AWS Trusted Advisor - Inspects and recommends to save money, improve system availability and performance, or help close security gaps. Checks security groups for rules that allow unrestricted access (0.0.0.0/0) to specific ports
 
-* Networking
+## Networking
 
   * API Gateway
 
@@ -360,7 +360,7 @@
 
     * [](https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html)AWS Site-to-Site VPN - Access to your remote network from your VPC
 
-* Security
+## Security
 
   * Artifact
 
@@ -414,7 +414,7 @@
     * [](https://docs.aws.amazon.com/waf/latest/developerguide/waf-chapter.html)AWS WAF - Allow, block, count or check HTTP(S) requests to CloudFront, API Gateway, Application Load Balancer or AppSync GraphQL
     * [](https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html)What are AWS WAF, AWS Shield, and AWS Firewall Manager?
 
-* Storage
+## Storage
 
   * AWS Backup
 
