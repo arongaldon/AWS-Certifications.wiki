@@ -185,114 +185,114 @@
 
   * Athena
 
-    * [](https://docs.aws.amazon.com/athena/latest/ug/what-is.html)Amazon Athena - Query service to analyze data in S3
-    * [](https://docs.aws.amazon.com/athena/latest/ug/work-with-data.html)Creating databases and tables
-    * [](https://docs.aws.amazon.com/athena/latest/ug/querying-athena-tables.html)Running queries
-    * [](https://docs.aws.amazon.com/athena/latest/ug/ddl-sql-reference.html)SQL reference
-    * [](https://docs.aws.amazon.com/athena/latest/ug/manage-queries-control-costs-with-workgroups.html)Using workgroups to control query access and costs
+    * [Amazon Athena](https://docs.aws.amazon.com/athena/latest/ug/what-is.html) - Query service to analyze data in S3
+    * [Creating databases and tables](https://docs.aws.amazon.com/athena/latest/ug/work-with-data.html)
+    * [Running queries](https://docs.aws.amazon.com/athena/latest/ug/querying-athena-tables.html)
+    * [SQL reference](https://docs.aws.amazon.com/athena/latest/ug/ddl-sql-reference.html)
+    * [Using workgroups](https://docs.aws.amazon.com/athena/latest/ug/manage-queries-control-costs-with-workgroups.html) - Control query access and costs
 
   * Augmented AI
 
-    * [](https://docs.aws.amazon.com/sagemaker/latest/dg/a2i-getting-started.html)Amazon Augmented AI - Built-in human review workflows for common machine learning use cases
+    * [Amazon Augmented AI](https://docs.aws.amazon.com/sagemaker/latest/dg/a2i-getting-started.html) - Built-in human review workflows for common machine learning use cases
 
   * Config
 
-    * [](https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html)AWS Config - View of the configurations of AWS resources
-    * [](https://docs.aws.amazon.com/config/latest/developerguide/evaluate-config.html)AWS Config Rules
-    * [](https://www.sumologic.com/blog/aws-config-vs-cloudtrail)AWS Config vs. CloudTrail
-    * [](https://docs.aws.amazon.com/config/latest/developerguide/aws-config-landing-page.html)Using AWS Config
+    * [AWS Config](https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html) - View of the configurations of AWS resources
+    * [AWS Config Rules](https://docs.aws.amazon.com/config/latest/developerguide/evaluate-config.html)
+    * [AWS Config vs. CloudTrail](https://www.sumologic.com/blog/aws-config-vs-cloudtrail)
+    * [Using AWS Config](https://docs.aws.amazon.com/config/latest/developerguide/aws-config-landing-page.html)
 
-  * EMR
+  * Amazon Elastic MapReduce
 
-    * [](https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-what-is-emr.html)Amazon EMR - Cluster for big data frameworks Hadoop and Spark
+    * [Amazon EMR](https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-what-is-emr.html) - Cluster for big data frameworks Hadoop and Spark
 
   * Glue
 
-    * [](https://docs.aws.amazon.com/glue/latest/dg/what-is-glue.html)AWS Glue - Fully managed ETL service
+    * [AWS Glue](https://docs.aws.amazon.com/glue/latest/dg/what-is-glue.html) - Fully managed ETL service
 
   * Kinesis
 
-    * [](https://docs.aws.amazon.com/streams/latest/dev/introduction.html)Amazon Kinesis Data Streams - Collect and process large stream of data in real time
-    * [](https://docs.aws.amazon.com/streams/latest/dev/working-with-streams.html)Creating and Managing Streams
+    * [Amazon Kinesis Data Streams](https://docs.aws.amazon.com/streams/latest/dev/introduction.html) - Collect and process large stream of data in real time
+    * [Creating and Managing Streams](https://docs.aws.amazon.com/streams/latest/dev/working-with-streams.html)
 
   * Managed Apache Airflow
 
-    * [](https://docs.aws.amazon.com/mwaa/latest/userguide/what-is-mwaa.html)Amazon MWAA - Managed orchestration service for Airflow to setup and operate end-to-end data pipelines
-    * [](https://docs.aws.amazon.com/mwaa/latest/userguide/using-mwaa.html)Managing MWAA environments
-    * [](https://docs.aws.amazon.com/mwaa/latest/userguide/working-dags.html)Working with DAGs
+    * [Amazon MWAA](https://docs.aws.amazon.com/mwaa/latest/userguide/what-is-mwaa.html) - Managed orchestration service for Airflow to setup and operate end-to-end data pipelines
+    * [Managing MWAA environments](https://docs.aws.amazon.com/mwaa/latest/userguide/using-mwaa.html)
+    * [Working with DAGs](https://docs.aws.amazon.com/mwaa/latest/userguide/working-dags.html)
 
   * QuickSight
 
-    * [](https://docs.aws.amazon.com/quicksight/latest/user/welcome.html)Amazon QuickSight - Business intelligence
+    * [Amazon QuickSight](https://docs.aws.amazon.com/quicksight/latest/user/welcome.html) - Business intelligence
 
 ## Databases
 
   * Amazon DocumentDB
 
-    * [](https://docs.aws.amazon.com/documentdb/latest/developerguide/what-is.html)Amazon DocumentDB - MongoDB to store data in flexible JSON-like documents
+    * [Amazon DocumentDB](https://docs.aws.amazon.com/documentdb/latest/developerguide/what-is.html) - MongoDB to store data in flexible JSON-like documents
 
   * Amazon Keyspaces
 
-    * [](https://docs.aws.amazon.com/keyspaces/latest/devguide/what-is-keyspaces.html)Amazon Keyspaces - Apache Cassandra NoSQL distributed database
+    * [Amazon Keyspaces](https://docs.aws.amazon.com/keyspaces/latest/devguide/what-is-keyspaces.html) - Apache Cassandra NoSQL distributed database
 
   * Amazon MemoryDB for Redis
 
-    * [](https://docs.aws.amazon.com/memorydb/latest/devguide/what-is-memorydb-for-redis.html)AWS MemoryDB for Redis - Durable in-memory database that delivers ultra-fast performance
+    * [AWS MemoryDB for Redis](https://docs.aws.amazon.com/memorydb/latest/devguide/what-is-memorydb-for-redis.html) - Durable in-memory database that delivers ultra-fast performance
 
   * Amazon Quantum Ledger Database
 
-    * [](https://docs.aws.amazon.com/qldb/latest/developerguide/what-is.html)Amazon QLDB - Ledger database to track all application data
+    * [Amazon QLDB](https://docs.aws.amazon.com/qldb/latest/developerguide/what-is.html) - Ledger database to track all application data
 
   * Amazon Timestream
 
-    * [](https://docs.aws.amazon.com/timestream/latest/developerguide/what-is-timestream.html)Amazon Timestream - Time series database
+    * [Amazon Timestream](https://docs.aws.amazon.com/timestream/latest/developerguide/what-is-timestream.html) - Time series database
 
   * DynamoDB
 
-    * [](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html)Amazon DynamoDB - Fast NoSQL database based on tables of items with attributes
-    * [](https://aws.amazon.com/es/dynamodb/dax)DAX DynamoDB Accelerator
-    * [](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/AutoScaling.html)DynamoDB Auto Scaling
+    * [Amazon DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html) - Fast NoSQL database based on tables of items with attributes
+    * [DAX](https://aws.amazon.com/es/dynamodb/dax) - DynamoDB Accelerator
+    * [DynamoDB Auto Scaling](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/AutoScaling.html)
 
   * ElastiCache
 
-    * [](https://docs.aws.amazon.com/elasticache/index.html)Amazon ElastiCache - In-memory cache for high performance
-    * [](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/SelectEngine.html)Comparing Memcached and Redis
+    * [Amazon ElastiCache](https://docs.aws.amazon.com/elasticache/index.html) - In-memory cache for high performance
+    * [Comparing Memcached and Redis](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/SelectEngine.html)
 
   * Neptune
 
-    * [](https://docs.aws.amazon.com/neptune/latest/userguide/intro.html)Amazon Neptune - Graph database for highly connected datasets
+    * [Amazon Neptune](https://docs.aws.amazon.com/neptune/latest/userguide/intro.html) - Graph database for highly connected datasets
 
   * Relational Database Service
 
-    * [](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html)Amazon RDS - DB instances based on SQL Server, Oracle, MySQL, MariaDB and PostgreSQL
-    * [](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_SQLServer.html)Microsoft SQL Server on Amazon RDS
-    * [](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_MySQL.html)MySQL on Amazon RDS
-    * [](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_PostgreSQL.html)PostgreSQL on Amazon RDS
-    * [](https://aws.amazon.com/blogs/database/scaling-your-amazon-rds-instance-vertically-and-horizontally)Scaling Your Amazon RDS Instance Vertically and Horizontally
+    * [Amazon RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) - DB instances based on SQL Server, Oracle, MySQL, MariaDB and PostgreSQL
+    * [Microsoft SQL Server on RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_SQLServer.html)
+    * [MySQL on RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_MySQL.html)
+    * [PostgreSQL on RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_PostgreSQL.html)
+    * [Scaling Your RDS Instance Vertically and Horizontally](https://aws.amazon.com/blogs/database/scaling-your-amazon-rds-instance-vertically-and-horizontally)
 
 ## Migration
 
   * Database Migration Service
 
-    * [](https://aws.amazon.com/dms)DMS - Migrate databases uninterruptedly
+    * [DMS](https://aws.amazon.com/dms) - Migrate databases uninterruptedly
 
   * Server Migration Service
 
-    * [](https://docs.aws.amazon.com/server-migration-service/latest/userguide/server-migration.html)AWS SMS - Automate the migration of on-premises VMware or Microsoft virtual machines
+    * [AWS SMS](https://docs.aws.amazon.com/server-migration-service/latest/userguide/server-migration.html) - Automate the migration of on-premises VMware or Microsoft virtual machines
 
   * Snow
 
-    * [](https://aws.amazon.com/snowball/?nc=sn&loc=4)AWS Snowball
-    * [](https://docs.aws.amazon.com/snowball/latest/ug/device-differences.html)AWS Snowball Device Differences
-    * [](https://docs.aws.amazon.com/snowball/latest/developer-guide/whatisedge.html)AWS Snowball Edge device - Move up to 10 PB of data with compute power compatible with S3 and EC2 endpoints
-    * [](https://docs.aws.amazon.com/snowball/latest/developer-guide/device-differences.html)AWS Snowball Edge Device Differences
-    * [](https://aws.amazon.com/snowcone/?nc=sn&loc=3)AWS Snowcone
-    * [](https://docs.aws.amazon.com/snowball/latest/snowcone-guide/snowcone-what-is-snowcone.html)AWS Snowcone device - Move up to 8 TB of data
-    * [](https://aws.amazon.com/snowmobile/?nc=sn&loc=5)AWS Snowmobile - Move up to 100 PB of data in a truck
+    * [AWS Snowball](https://aws.amazon.com/snowball/?nc=sn&loc=4)
+    * [AWS Snowball Device Differences](https://docs.aws.amazon.com/snowball/latest/ug/device-differences.html)
+    * [AWS Snowball Edge device](https://docs.aws.amazon.com/snowball/latest/developer-guide/whatisedge.html) - Move up to 10 PB of data with compute power compatible with S3 and EC2 endpoints
+    * [AWS Snowball Edge Device Differences](https://docs.aws.amazon.com/snowball/latest/developer-guide/device-differences.html)
+    * [AWS Snowcone](https://aws.amazon.com/snowcone/?nc=sn&loc=3)
+    * [AWS Snowcone device](https://docs.aws.amazon.com/snowball/latest/snowcone-guide/snowcone-what-is-snowcone.html) - Move up to 8 TB of data
+    * [AWS Snowmobile](https://aws.amazon.com/snowmobile/?nc=sn&loc=5) - Move up to 100 PB of data in a truck
 
   * Strategies
 
-    * [](https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud)Strategies for Migrating Applications to the Cloud
+    * [Strategies for Migrating Applications to the Cloud](https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud)
 
 ## Monitoring
 
