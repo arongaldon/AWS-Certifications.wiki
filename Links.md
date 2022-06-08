@@ -445,9 +445,9 @@
 
   * Storage Gateway
 
-    * [](https://docs.aws.amazon.com/filegateway/latest/files3/what-is-file-s3.html)Amazon S3 File Gateway - Connect S3 to an on-premises appliance using NFS and SMB
-    * [](https://docs.aws.amazon.com/filegateway/latest/filefsxw/what-is-file-fsxw.html)FSx File Gateway
-    * [](https://docs.aws.amazon.com/storagegateway/latest/tgw/WhatIsStorageGateway.html)Tape Gateway
-    * [](https://docs.aws.amazon.com/storagegateway/latest/vgw/WhatIsStorageGateway.html)Volume Gateway
+    * [Amazon S3 File Gateway](https://docs.aws.amazon.com/filegateway/latest/files3/what-is-file-s3.html) - Connect S3 to an on-premises appliance using NFS and SMB
+    * [FSx File Gateway](https://docs.aws.amazon.com/filegateway/latest/filefsxw/what-is-file-fsxw.html)
+    * [Tape Gateway](https://docs.aws.amazon.com/storagegateway/latest/tgw/WhatIsStorageGateway.html)
+    * [Volume Gateway](https://docs.aws.amazon.com/storagegateway/latest/vgw/WhatIsStorageGateway.html)
 
-    * [](https://aws.amazon.com/marketplace)Marketplace
+* [Marketplace](https://aws.amazon.com/marketplace)
