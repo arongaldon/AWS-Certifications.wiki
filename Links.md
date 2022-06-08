@@ -298,150 +298,150 @@
 
   * CloudTrail
 
-    * [](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html)AWS CloudTrail - Audit account by recording as events the actions taken by users, roles or services
-    * [](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-working-with-log-files.html)Working with CloudTrail log files
+    * [AWS CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html) - Audit account by recording as events the actions taken by users, roles or services
+    * [Working with CloudTrail log files](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-working-with-log-files.html)
 
   * CloudWatch
 
-    * [](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html)Amazon CloudWatch - Monitor resources and applications in real time
-    * [](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html)Using Amazon CloudWatch alarms
+    * [Amazon CloudWatch](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html) - Monitor resources and applications in real time
+    * [Using Amazon CloudWatch alarms](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html)
 
   * Health Dashboard
 
-    * [](https://docs.aws.amazon.com/health/latest/ug/getting-started-health-dashboard.html)AWS Health Dashboard – Alerts and remediation guidance when AWS is experiencing events that may have an impact
+    * [AWS Health Dashboard](https://docs.aws.amazon.com/health/latest/ug/getting-started-health-dashboard.html) – Alerts and remediation guidance when AWS is experiencing events that may have an impact
 
   * System Manager
 
-    * [](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html)AWS Systems Manager - View operational data from multiple services and automate operational tasks
+    * [AWS Systems Manager](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html) - View operational data from multiple services and automate operational tasks
 
   * Trusted Advisor
 
-    * [](https://docs.aws.amazon.com/awssupport/latest/user/trusted-advisor.html)AWS Trusted Advisor - Inspects and recommends to save money, improve system availability and performance, or help close security gaps. Checks security groups for rules that allow unrestricted access (0.0.0.0/0) to specific ports
+    * [AWS Trusted Advisor](https://docs.aws.amazon.com/awssupport/latest/user/trusted-advisor.html) - Inspects and recommends to save money, improve system availability and performance, or help close security gaps. Checks security groups for rules that allow unrestricted access (0.0.0.0/0) to specific ports
 
 ## Networking
 
   * API Gateway
 
-    * [](https://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.html)AWS API Gateway - Manage REST, HTTP and WebSocket APIs
+    * [AWS API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.html) - Manage REST, HTTP and WebSocket APIs
 
   * CloudFront
 
-    * [](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html)Amazon CloudFront - Speed up distribution of web content through edge locations
-    * [](https://aws.amazon.com/cloudfront/features/?whats-new-cloudfront.sort-by=item.additionalFields.postDateTime&whats-new-cloudfront.sort-order=desc#Global_Edge_Network)Edge locations - Content Delivery Network (CDN)
+    * [Amazon CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html) - Speed up distribution of web content through edge locations
+    * [Edge locations](https://aws.amazon.com/cloudfront/features/?whats-new-cloudfront.sort-by=item.additionalFields.postDateTime&whats-new-cloudfront.sort-order=desc#Global_Edge_Network) - Content Delivery Network (CDN)
 
   * Direct Connect
 
-    * [](https://docs.aws.amazon.com/directconnect/latest/UserGuide/Welcome.html)AWS Direct Connect - Link internal network to AWS over fiber-optic cable
+    * [AWS Direct Connect](https://docs.aws.amazon.com/directconnect/latest/UserGuide/Welcome.html) - Link internal network to AWS over fiber-optic cable
 
   * Elastic Load Balancing
 
-    * [](https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html)Amazon ELB - Distribute incoming traffic across multiple targets, such as EC2 instances
+    * [Amazon ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html) - Distribute incoming traffic across multiple targets, such as EC2 instances
 
   * Global Accelerator
 
-    * [](https://docs.aws.amazon.com/managedservices/latest/userguide/global-acc.html)AWS Global Accelerator - Network layer to improve availability and performance for applications used by a global audience
+    * [AWS Global Accelerator](https://docs.aws.amazon.com/managedservices/latest/userguide/global-acc.html) - Network layer to improve availability and performance for applications used by a global audience
 
   * Outposts
 
-    * [](https://docs.aws.amazon.com/outposts/latest/userguide/what-is-outposts.html)AWS Outposts - Extend AWS to customer premises local private cloud
+    * [AWS Outposts](https://docs.aws.amazon.com/outposts/latest/userguide/what-is-outposts.html) - Extend AWS to customer premises local private cloud
 
   * Route 53
 
-    * [](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html)Amazon Route 53 - DNS to register domains, route traffic, connect requests and healthcheck resources
+    * [Amazon Route 53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html) - DNS to register domains, route traffic, connect requests and healthcheck resources
 
   * Virtual Private Cloud
 
-    * [](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html)Amazon VPC - Launch resources into a virtual scalable network
-    * [](https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html)Logging IP traffic using VPC Flow Logs
+    * [Amazon VPC](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html) - Launch resources into a virtual scalable network
+    * [Logging IP traffic using VPC Flow Logs](https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html)
 
   * Virtual Private Network
 
-    * [](https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html)AWS Site-to-Site VPN - Access to your remote network from your VPC
+    * [AWS Site-to-Site VPN](https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html) - Access to your remote network from your VPC
 
 ## Security
 
   * Artifact
 
-    * [](https://docs.aws.amazon.com/artifact/latest/ug/what-is-aws-artifact.html)AWS Artifact - Security and compliance documents
+    * [AWS Artifact](https://docs.aws.amazon.com/artifact/latest/ug/what-is-aws-artifact.html) - Security and compliance documents
 
   * Cloud Hardware Security Module
 
-    * [](https://docs.aws.amazon.com/cloudhsm/latest/userguide/introduction.html)AWS CloudHSM - Processes cryptographic operations and provides secure storage for the keys
+    * [AWS CloudHSM](https://docs.aws.amazon.com/cloudhsm/latest/userguide/introduction.html) - Processes cryptographic operations and provides secure storage for the keys
 
   * GuardDuty
 
-    * [](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html)Amazon GuardDuty - Intelligent security threads detector by monitoring logs and data events
+    * [Amazon GuardDuty](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html) - Intelligent security threads detector by monitoring logs and data events
 
   * Identity and Access Management
 
-    * [](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html)AWS IAM - Control access to resources
-    * [](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html)I1 Users
-    * [](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_groups.html)I2 User groups
-    * [](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html)I3 Roles
-    * [](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_tags.html)I4 Tags
-    * [](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp.html)I5 Temporary security credentials
-    * [](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_root-user.html)I6 AWS account root user - Can do many things, inluding changing the account name or support plans
-    * [](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_managed-vs-inline.html)Managed policies and inline policies
-    * [](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html)Managing access keys for IAM users - Two access keys: ID and secret
+    * [AWS IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html) - Control access to resources
+      1. [Users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html)
+      2. [User groups](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_groups.html)
+      3. [Roles](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html)
+      4. [Tags](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_tags.html)
+      5. [Temporary security credentials](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp.html)
+      6. [AWS account root user](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_root-user.html) - Can do many things, inluding changing the account name or support plans
+    * [Managed policies and inline policies](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_managed-vs-inline.html)
+    * [Managing access keys for IAM users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html) - Two access keys: ID and secret
 
   * Inspector
 
-    * [](https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html)Amazon Inspector - Best practices and vulnerability scanner for workloads on EC2 instances and images in ECR
+    * [Amazon Inspector](https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html) - Best practices and vulnerability scanner for workloads on EC2 instances and images in ECR
 
   * Key Management Service
 
-    * [](https://docs.aws.amazon.com/kms/latest/developerguide/overview.html)AWS KMS - Create and control cryptographic keys for data on rest
-    * [](https://docs.aws.amazon.com/kms/latest/developerguide/control-access.html)KMS Authentication and access control
+    * [AWS KMS](https://docs.aws.amazon.com/kms/latest/developerguide/overview.html) - Create and control cryptographic keys for data on rest
+    * [KMS Authentication and access control](https://docs.aws.amazon.com/kms/latest/developerguide/control-access.html)
 
   * Macie
 
-    * [](https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html)Amazon Macie - Data security and privacy service that uses ML and patterns to discover, monitor, and protect sensitive data
+    * [Amazon Macie](https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html) - Data security and privacy service that uses ML and patterns to discover, monitor, and protect sensitive data
 
   * Secrets Manager
 
-    * [](https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html)AWS Secrets Manager - Replace hardcoded credentials in your code
+    * [AWS Secrets Manager](https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html) - Replace hardcoded credentials in your code
 
   * Shared Responsibility Model
 
-    * [](https://docs.aws.amazon.com/whitepapers/latest/introduction-devops-aws/shared-responsibility.html)AWS Shared Responsibility Model - Between AWS and the customer
-    * [](https://aws.amazon.com/compliance/shared-responsibility-model)Shared Responsibility Model
+    * [AWS Shared Responsibility Model](https://docs.aws.amazon.com/whitepapers/latest/introduction-devops-aws/shared-responsibility.html) - Security assurance tasks shared between AWS and the customer
+    * [Shared Responsibility Model](https://aws.amazon.com/compliance/shared-responsibility-model)
 
   * Web Application Firewall &amp; Shield
 
-    * [](https://docs.aws.amazon.com/waf/latest/developerguide/shield-chapter.html)AWS Shield - Protection against DDos attacks
-    * [](https://docs.aws.amazon.com/waf/latest/developerguide/waf-chapter.html)AWS WAF - Allow, block, count or check HTTP(S) requests to CloudFront, API Gateway, Application Load Balancer or AppSync GraphQL
-    * [](https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html)What are AWS WAF, AWS Shield, and AWS Firewall Manager?
+    * [AWS Shield](https://docs.aws.amazon.com/waf/latest/developerguide/shield-chapter.html) - Protection against DDos attacks
+    * [AWS WAF](https://docs.aws.amazon.com/waf/latest/developerguide/waf-chapter.html) - Allow, block, count or check HTTP(S) requests to CloudFront, API Gateway, Application Load Balancer or AppSync GraphQL
+    * [What are AWS WAF, AWS Shield, and AWS Firewall Manager?](https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html)
 
 ## Storage
 
   * AWS Backup
 
-    * [](https://docs.aws.amazon.com/aws-backup/latest/devguide/whatisbackup.html)AWS Backup - Centralized and automated backups
+    * [AWS Backup](https://docs.aws.amazon.com/aws-backup/latest/devguide/whatisbackup.html) - Centralized and automated backups
 
   * AWS Elastic Disaster Recovery
 
-    * [](https://docs.aws.amazon.com/drs/latest/userguide/what-is-drs.html)AWS EDR - Minimizes downtime and data loss with replication and point-in-time recovery
+    * [AWS EDR](https://docs.aws.amazon.com/drs/latest/userguide/what-is-drs.html) - Minimizes downtime and data loss with replication and point-in-time recovery
 
   * EFS
 
-    * [](https://docs.aws.amazon.com/efs/latest/ug/whatisefs.html)Amazon Elastic File System - Serverless and elastic file system that can be used from multiple compute instances across multiple Availability Zones in a region
+    * [Amazon Elastic File System](https://docs.aws.amazon.com/efs/latest/ug/whatisefs.html) - Serverless and elastic file system that can be used from multiple compute instances across multiple Availability Zones in a region
 
   * Elastic Block Store
 
-    * [](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEBS.html)Amazon EBS - Block level storage volumes for use with EC2 instances
+    * [Amazon EBS](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEBS.html) - Block level storage volumes for use with EC2 instances
 
   * FSx
 
-    * [](https://docs.aws.amazon.com/fsx/latest/WindowsGuide/what-is.html)Amazon FSx for Windows File Server - Native Windows file system
+    * [Amazon FSx for Windows File Server](https://docs.aws.amazon.com/fsx/latest/WindowsGuide/what-is.html) - Native Windows file system
 
   * Simple Storage Service
 
-    * [](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)Amazon S3 - Unlimited size buckets to store objects to be written once and read several times by a unique URL
-    * [](https://docs.aws.amazon.com/amazonglacier/latest/dev/introduction.html)Amazon S3 Glacier - Low-cost S3 storage for archiving and backup objects
-    * [](https://docs.aws.amazon.com/AmazonS3/latest/userguide/transfer-acceleration.html)Configuring fast, secure file transfers using Amazon S3 Transfer Acceleration
-    * [](https://docs.aws.amazon.com/amazonglacier/latest/dev/downloading-an-archive-two-steps.html)Retrieving S3 Glacier Archives
-    * [](https://aws.amazon.com/s3/faqs)S3 faq
-    * [](https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html#sc-freq-data-access)Storage classes
+    * [Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html) - Unlimited size buckets to store objects to be written once and read several times by a unique URL
+    * [Amazon S3 Glacier](https://docs.aws.amazon.com/amazonglacier/latest/dev/introduction.html) - Low-cost S3 storage for archiving and backup objects
+    * [Configuring fast, secure file transfers using Amazon S3 Transfer Acceleration](https://docs.aws.amazon.com/AmazonS3/latest/userguide/transfer-acceleration.html)
+    * [Retrieving S3 Glacier Archives](https://docs.aws.amazon.com/amazonglacier/latest/dev/downloading-an-archive-two-steps.html)
+    * [S3 faq](https://aws.amazon.com/s3/faqs)
+    * [Storage classes](https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html#sc-freq-data-access)
 
   * Storage Gateway
 
@@ -449,5 +449,7 @@
     * [FSx File Gateway](https://docs.aws.amazon.com/filegateway/latest/filefsxw/what-is-file-fsxw.html)
     * [Tape Gateway](https://docs.aws.amazon.com/storagegateway/latest/tgw/WhatIsStorageGateway.html)
     * [Volume Gateway](https://docs.aws.amazon.com/storagegateway/latest/vgw/WhatIsStorageGateway.html)
+
+## ·
 
 * [Marketplace](https://aws.amazon.com/marketplace)
