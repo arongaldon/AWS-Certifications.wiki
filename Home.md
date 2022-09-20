@@ -1,4 +1,4 @@
-# Welcome to the AWS-CLF-01 wiki!
+# Welcome to the AWS Certifications wiki!
 
 1. https://github.com/arongaldon/AWS-Certifications/wiki/AWS-CLF-C01
 
