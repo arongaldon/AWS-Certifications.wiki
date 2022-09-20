@@ -5,3 +5,5 @@ Welcome to the AWS Certifications wiki!
 2. [AWS-SAA-C03](https://github.com/arongaldon/AWS-Certifications/wiki/AWS-SAA-C03): Certified Solutions Architect - Associate
 
 3. AWS-DVA-C01: Certified Developer - Associate
+
+4. AWS-DAS-C01: Certified Data Analytics - Specialty
