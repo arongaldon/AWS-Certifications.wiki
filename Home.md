@@ -1,5 +1,5 @@
 Welcome to the AWS Certifications wiki!
 
-1. https://github.com/arongaldon/AWS-Certifications/wiki/AWS-CLF-C01
+1. [AWS-CLF-C01](https://github.com/arongaldon/AWS-Certifications/wiki/AWS-CLF-C01)
 
-2. https://github.com/arongaldon/AWS-Certifications/wiki/AWS-SAA-C03
+2. [AWS-SAA-C03](https://github.com/arongaldon/AWS-Certifications/wiki/AWS-SAA-C03)
