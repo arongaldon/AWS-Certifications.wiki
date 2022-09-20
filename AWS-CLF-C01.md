@@ -1,4 +1,4 @@
-# AWS-CLF-C01
+# AWS Certified Cloud Practitioner 2022
 
 ## The Cloud
 
