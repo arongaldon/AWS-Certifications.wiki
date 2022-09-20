@@ -1,10 +1,10 @@
 **AWS Certified Cloud Practitioner** 2022
 
-## The Cloud
+# The Cloud
 
 On-demand resources and applications through the Internet pay-as-you-go.
 
-### Benefits
+## Benefits
 
 1. Trade upfront expenses to variable expenses instead.
 2. Stop spending money in data centers.
@@ -13,7 +13,7 @@ On-demand resources and applications through the Internet pay-as-you-go.
 5. Speed in deploying apps.
 6. Go global in minutes.
 
-### Models of service
+## Models of service
 
 1. IaaS: net+computers+storage.
 2. Paas: hardware and software managed by your provider.
