@@ -1,6 +1,4 @@
-# AWS-CLF-C01 Links
-
-## Architecture
+# Architecture
 
   * Global Infrastruture
 
@@ -17,7 +15,7 @@
       5. [Cost Optimization](https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-optimization.html)
       6. [Sustainability](https://docs.aws.amazon.com/wellarchitected/latest/framework/sustainability.html)
 
-## Business
+# Business
 
   * Cloud Adoption Framework
 
@@ -46,7 +44,7 @@
 
     * [Amazon SES](https://docs.aws.amazon.com/ses/latest/dg/Welcome.html) - Send and receive emails using our own addresses and domains
 
-## Certifications
+# Certifications
 
   * Exam
 
@@ -58,7 +56,7 @@
     * [AWS Certified Cloud Practitioner in 3 steps](https://towardsdatascience.com/3-steps-to-get-aws-cloud-practitioner-certified-in-2-weeks-or-less-772178f48249)
     * [AWS Certified Cloud Practitioner resources](https://github.com/yurynino/learning-aws-practitioner)
 
-## Compute
+# Compute
 
   * App Runner
 
@@ -115,7 +113,7 @@
 
     * [AWS Serverless Application Repository](https://docs.aws.amazon.com/serverlessrepo/latest/devguide/what-is-serverlessrepo.html) - Make it easy to find, deploy and publish serverless applications
 
-## Containers
+# Containers
 
   * Elastic Container Registry
 
@@ -134,7 +132,7 @@
 
     * [ROSA](https://docs.aws.amazon.com/ROSA/latest/userguide/what-is-rosa.html) - Managed OpenShift for containerized applications
 
-## Costs
+# Costs
 
   * AWS Application Cost Profiler
 
@@ -181,7 +179,7 @@
       3. [Enterprise On-Ramp Support](https://aws.amazon.com/premiumsupport/plans/enterprise-onramp)
       4. [Enterprise Support](https://aws.amazon.com/premiumsupport/plans/enterprise)
 
-## Data
+# Data
 
   * Athena
 
@@ -225,7 +223,7 @@
 
     * [Amazon QuickSight](https://docs.aws.amazon.com/quicksight/latest/user/welcome.html) - Business intelligence
 
-## Databases
+# Databases
 
   * Amazon DocumentDB
 
@@ -270,7 +268,7 @@
     * [PostgreSQL on RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_PostgreSQL.html)
     * [Scaling Your RDS Instance Vertically and Horizontally](https://aws.amazon.com/blogs/database/scaling-your-amazon-rds-instance-vertically-and-horizontally)
 
-## Migration
+# Migration
 
   * Database Migration Service
 
@@ -294,7 +292,7 @@
 
     * [Strategies for Migrating Applications to the Cloud](https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud)
 
-## Monitoring
+# Monitoring
 
   * CloudTrail
 
@@ -318,7 +316,7 @@
 
     * [AWS Trusted Advisor](https://docs.aws.amazon.com/awssupport/latest/user/trusted-advisor.html) - Inspects and recommends to save money, improve system availability and performance, or help close security gaps. Checks security groups for rules that allow unrestricted access (0.0.0.0/0) to specific ports
 
-## Networking
+# Networking
 
   * API Gateway
 
@@ -358,7 +356,7 @@
 
     * [AWS Site-to-Site VPN](https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html) - Access to your remote network from your VPC
 
-## Security
+# Security
 
   * Artifact
 
@@ -412,7 +410,7 @@
     * [AWS WAF](https://docs.aws.amazon.com/waf/latest/developerguide/waf-chapter.html) - Allow, block, count or check HTTP(S) requests to CloudFront, API Gateway, Application Load Balancer or AppSync GraphQL
     * [What are AWS WAF, AWS Shield, and AWS Firewall Manager?](https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html)
 
-## Storage
+# Storage
 
   * AWS Backup
 
@@ -449,7 +447,6 @@
     * [FSx File Gateway](https://docs.aws.amazon.com/filegateway/latest/filefsxw/what-is-file-fsxw.html)
     * [Tape Gateway](https://docs.aws.amazon.com/storagegateway/latest/tgw/WhatIsStorageGateway.html)
     * [Volume Gateway](https://docs.aws.amazon.com/storagegateway/latest/vgw/WhatIsStorageGateway.html)
-
-## ·
+# ·
 
 * [Marketplace](https://aws.amazon.com/marketplace)
