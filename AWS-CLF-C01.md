@@ -39,5 +39,5 @@ On-demand resources and applications through the Internet pay-as-you-go.
   4. Spot Instances
   5. Dedicated Hosts
 
-[Links](https://github.com/arongaldon/AWS-CLF-01/wiki/Links)
+[Links](https://github.com/arongaldon/AWS-Certifications/wiki/AWS-CLF-C01-Links)
 
