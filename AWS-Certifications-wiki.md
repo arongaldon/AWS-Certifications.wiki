@@ -1,7 +1,9 @@
-1. [AWS-CLF-C01](https://github.com/arongaldon/AWS-Certifications/wiki/AWS-CLF-C01): Certified Cloud Practitioner - Foundational
+AWS Certified:
 
-2. [AWS-SAA-C03](https://github.com/arongaldon/AWS-Certifications/wiki/AWS-SAA-C03): Certified Solutions Architect - Associate
+1. [CLF-C01](https://github.com/arongaldon/AWS-Certifications/wiki/AWS-CLF-C01): Cloud Practitioner - Foundational
 
-3. AWS-DVA-C01: Certified Developer - Associate
+2. [SAA-C03](https://github.com/arongaldon/AWS-Certifications/wiki/AWS-SAA-C03): Solutions Architect - Associate
 
-4. AWS-DAS-C01: Certified Data Analytics - Specialty
+3. DVA-C01: Developer - Associate
+
+4. DAS-C01: Data Analytics - Specialty
