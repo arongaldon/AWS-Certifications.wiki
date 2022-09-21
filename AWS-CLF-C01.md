@@ -56,5 +56,9 @@ Service models:
   4. Spot Instances
   5. Dedicated Hosts
 
+# Shared Responsibility Model
+
+[AWS Shared Responsibility Model](https://aws.amazon.com/compliance/shared-responsibility-model)
+
 [Links](https://github.com/arongaldon/AWS-Certifications/wiki/AWS-CLF-C01-Links)
 
