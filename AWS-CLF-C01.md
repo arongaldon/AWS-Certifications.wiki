@@ -69,6 +69,7 @@ Service models:
 
 * Region:
   * physical boundary with AWS data centers
+  * contains one or more AZs
 * Availability zone:
   * 1-6 data centers
   * redundant power and networking
