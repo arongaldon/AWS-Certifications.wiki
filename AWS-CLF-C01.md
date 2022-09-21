@@ -26,9 +26,15 @@ In other words:
 
 ## Models of service
 
-1. IaaS: net+computers+storage.
-2. Paas: hardware and software managed by your provider.
-3. Saas: complete solution.
+Deployment models:
+* On-premises
+* All in the cloud
+* Hybrid deployment
+
+Service models:
+* IaaS: customers manage the infrastructure (network + compute + storage) and their applications.
+* Paas: customers only manage their applications.
+* Saas: customers are only users of the applications.
 
 * EC2
 
