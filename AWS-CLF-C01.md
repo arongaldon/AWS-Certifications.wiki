@@ -69,11 +69,15 @@ Service models:
 
 * Region:
   * physical boundary with AWS data centers
-  * contains one or more AZs
+  * contains one or more AZs located in different areas within the same region
 * Availability zone:
-  * 1-6 data centers
+  * 1-6 data centers independent of other AZs in the same region
   * redundant power and networking
   * multiple availability zones are withing a region
+* Edge location
+  * data center that provides the lowest latency to the user requests
+  * they are used by [Amazon CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide), a global Content Delivery Network service
+
 ---
 
 [Links](https://github.com/arongaldon/AWS-Certifications/wiki/AWS-CLF-C01-Links)
