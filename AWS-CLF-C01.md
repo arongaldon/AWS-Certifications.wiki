@@ -63,5 +63,17 @@ Service models:
 * Amazon takes care of the security **of** the cloud. It manages the services and the hardware.
 * The customers take care of the security **in** the cloud. They manage their own data encryption and integrity.
 
+# Regions and availability zones
+
+[AWS Global Infrastructure](https://aws.amazon.com/about-aws/global-infrastructure)
+
+* Region:
+  * physical boundary with AWS data centers
+* Availability zone:
+  * 1-6 data centers
+  * redundant power and networking
+  * multiple availability zones are withing a region
+---
+
 [Links](https://github.com/arongaldon/AWS-Certifications/wiki/AWS-CLF-C01-Links)
 
