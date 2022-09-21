@@ -60,8 +60,8 @@ Service models:
 
 [AWS Shared Responsibility Model](https://aws.amazon.com/compliance/shared-responsibility-model)
 
-Amazon takes care of the security **of** the cloud. It manages the services and the hardware.
-The customers take care of the security **in** the cloud. They manage their own data encryption and integrity.
+* Amazon takes care of the security **of** the cloud. It manages the services and the hardware.
+* The customers take care of the security **in** the cloud. They manage their own data encryption and integrity.
 
 [Links](https://github.com/arongaldon/AWS-Certifications/wiki/AWS-CLF-C01-Links)
 
