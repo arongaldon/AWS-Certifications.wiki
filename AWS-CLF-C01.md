@@ -13,6 +13,17 @@ On-demand resources and applications through the Internet pay-as-you-go.
 5. Speed in deploying apps.
 6. Go global in minutes.
 
+In other words:
+
+* Reduced:
+  * Hardware costs
+  * Operational costs
+  * Deployment costs
+* Increased:
+  * Resiliency
+  * Performance
+  * Capacity
+
 ## Models of service
 
 1. IaaS: net+computers+storage.
